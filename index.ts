@@ -2,7 +2,7 @@ import express from "express";
 import http from "http";
 import cors from "cors";
 import { Server, Socket } from "socket.io";
-import { goals } from "./data.ts";
+import { goals } from "./data";
 
 type Team = "A" | "B";
 interface Player {
